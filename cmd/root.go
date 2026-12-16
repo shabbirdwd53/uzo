@@ -5,7 +5,7 @@ Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
 You may obtain a copy of the License at
 
-    http://www.apache.org/licenses/LICENSE-2.0
+	http://www.apache.org/licenses/LICENSE-2.0
 
 Unless required by applicable law or agreed to in writing, software
 distributed under the License is distributed on an "AS IS" BASIS,
@@ -29,7 +29,7 @@ var cfgFile string
 // rootCmd represents the base command when called without any subcommands
 var rootCmd = &cobra.Command{
 	Use:     "uzo",
-	Version: "1.0.0",
+	Version: "1.0.1",
 	Short:   "uzo (Unzip and Open) can be used to unzip and open the directory withh IDE",
 	Long: `uzo (Unzip and Open) can be used to unzip the specified
 		   file into the folder and open that folder into the specified IDE or Text Editor`,

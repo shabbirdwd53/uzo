@@ -5,7 +5,7 @@ Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
 You may obtain a copy of the License at
 
-    http://www.apache.org/licenses/LICENSE-2.0
+	http://www.apache.org/licenses/LICENSE-2.0
 
 Unless required by applicable law or agreed to in writing, software
 distributed under the License is distributed on an "AS IS" BASIS,
@@ -33,6 +33,7 @@ var ideaCmd = &cobra.Command{
 	Long: `This command will help to open the unzipped folder
 			to IntelliJ IDEA.
 			In order for this command to work, IntelliJ IDEA should be installed in your system`,
+
 	Run: func(cmd *cobra.Command, args []string) {
 		fmt.Println(File)
 		var filename string
